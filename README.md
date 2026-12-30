@@ -5,7 +5,7 @@
 **Event:** HackTheFuture Hackathon (We Code Coders) — Round 2: The Build  
 **Team:** Team Altai | **Participant & Team Leader:** Priyanshu Soni (Solo)  
 **Stack:** React 18 · TypeScript · Vite · Tailwind CSS v4 · Vitest  
-**Live Demo:** _[Deploy this folder on Vercel / Netlify — zero login required]_
+**Live Demo:** https://briefready-eta-topaz.vercel.app/_
 
 ---
 
